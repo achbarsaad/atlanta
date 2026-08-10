@@ -1,6 +1,5 @@
 __pycache__/
 *.py[cod]
-*.pkl
 .streamlit/secrets.toml
 .env
 *.egg-info/
